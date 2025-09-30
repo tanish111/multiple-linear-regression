@@ -1,0 +1,8 @@
+Understanding the 3 most common loss functions for Machine Learning Regression
+https://towardsdatascience.com/understanding-the-3-most-common-loss-functions-for-machine-learning-regression-23e0ef3e14d3
+
+End-to-End Introduction to Evaluating Regression Models
+https://www.analyticsvidhya.com/blog/2021/10/evaluation-metric-for-regression-models/
+
+Linear Regression
+https://ml-cheatsheet.readthedocs.io/en/latest/linear_regression.html#cost-function

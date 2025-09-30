@@ -1,0 +1,4 @@
+numpy==1.22.1
+scikit_learn==1.0.2
+torch==1.10.1
+torchswarm==0.0.1
